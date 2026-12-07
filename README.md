@@ -20,7 +20,28 @@ The demo is the easy part. What matters is what happens when the agent is wrong,
 
 ## 🛠️ Stack
 
-Python, FastAPI, LangGraph, LangChain. PostgreSQL and pgvector, ChromaDB, Redis. AWS (Bedrock, Textract, Lambda), Docker, GitHub Actions. MCP, Gemini, Claude, Ollama.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,fastapi,bash,linux&theme=dark" />
+</p>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,redis,docker,aws,gcp&theme=dark" />
+</p>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions&theme=dark" />
+</p>
+
+<p align="left">
+  <img src="https://cdn.simpleicons.org/langchain/1C3C3C" height="40" alt="LangChain" />
+  <img src="https://cdn.simpleicons.org/n8n/EA4B71" height="40" alt="n8n" />
+  <img src="https://cdn.simpleicons.org/make/6D00CC" height="40" alt="Make" />
+  <img src="https://cdn.simpleicons.org/jira/0052CC" height="40" alt="Jira" />
+  <img src="https://cdn.simpleicons.org/googlegemini/4285F4" height="40" alt="Gemini" />
+  <img src="https://cdn.simpleicons.org/ollama/FFFFFF" height="40" alt="Ollama" />
+</p>
+
+
 
 ## 📍 Find me here
 [LinkedIn](www.linkedin.com/in/ayushaman24/) | [X](x.com/aman_ayush4) | [Portfolio](ayush-aman.vercel.app) | amanayush2704@gmail.com <br>
