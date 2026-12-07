@@ -2,6 +2,10 @@
 
 I build agentic and RAG systems that survive production, not notebooks. LLM pipelines with routing, retrieval and fallback, sitting under real workflows.
 
+## 🏗️ Current Status
+
+Building [Achaia Labs](https://www.achaialabs.tech/) — making technology work for businesses.
+
 ## 🚀 Built & Shipped
 
 - [KriyamaanAI](https://github.com/ayush23a/KriyamaanAI): stateful agentic RAG with intent-based routing across conversational, document and live web modes, hybrid retrieval and multi-LLM fallback. Every answer resolves to answer, clarify, abstain, or flag a conflict between sources. It abstains instead of guessing.
