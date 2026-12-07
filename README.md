@@ -4,11 +4,11 @@ I build agentic and RAG systems that survive production, not notebooks. LLM pipe
 
 ## 🚀 Built & Shipped
 
-- [KriyamaanAI](github.com/ayush23a/KriyamaanAI): stateful agentic RAG with intent-based routing across conversational, document and live web modes, hybrid retrieval and multi-LLM fallback. Every answer resolves to answer, clarify, abstain, or flag a conflict between sources. It abstains instead of guessing.
+- [KriyamaanAI](https://github.com/ayush23a/KriyamaanAI): stateful agentic RAG with intent-based routing across conversational, document and live web modes, hybrid retrieval and multi-LLM fallback. Every answer resolves to answer, clarify, abstain, or flag a conflict between sources. It abstains instead of guessing.
 
-- [Automated Email Summariser Agent](github.com/ayush23a/Automated_Email_Summariser_Agent): cron-scheduled LangGraph agent over Gmail. Scores relevance, prioritises and summarises daily mail, saves 2+ hours a day.
+- [Automated Email Summariser Agent](https://github.com/ayush23a/Automated_Email_Summariser_Agent): cron-scheduled LangGraph agent over Gmail. Scores relevance, prioritises and summarises daily mail, saves 2+ hours a day.
 
-- [Fixpert](marketplace.visualstudio.com/items?itemName=AyushAman.fixpert): VS Code extension, live on the Marketplace. Reads stack traces and terminal output as they come in, ranks root causes with confidence scores, suggests step-by-step fixes without touching your code. Stateless by design, no raw log persistence.
+- [Fixpert](https://github.com/ayush23a/Fixpert): VS Code extension, live on the Marketplace. Reads stack traces and terminal output as they come in, ranks root causes with confidence scores, suggests step-by-step fixes without touching your code. Stateless by design, no raw log persistence. [Live](https://marketplace.visualstudio.com/items?itemName=AyushAman.fixpert)
 
 ## 🧠 How I think about agents
 
