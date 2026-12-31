@@ -1,4 +1,4 @@
-## Greetings, I'm Ayush 👋
+## Hey there, I'm Ayush👋
 
 I build agentic AI and RAG systems that survive production, not notebooks. LLM pipelines with routing, retrieval and fallback, sitting under real workflows.
 
