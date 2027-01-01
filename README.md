@@ -14,6 +14,8 @@ Building [Achaia Labs](https://www.achaialabs.tech/) — making technology work 
 
 - [Fixpert](https://github.com/ayush23a/Fixpert): VS Code extension, live on the Marketplace. Reads stack traces and terminal output as they come in, ranks root causes with confidence scores, suggests step-by-step fixes without touching your code. Stateless by design, no raw log persistence. [Live](https://marketplace.visualstudio.com/items?itemName=AyushAman.fixpert)
 
+- [VoiceFlow](https://github.com/ayush23a/VoiceFlow): built a global voice dictation built natively for Arch Linux & KDE Plasma Wayland. A persistent systemd user daemon keeps faster-whisper warm in memory, listens on 127.0.0.1:65432, refines text via Groq (with offline fallback), and types into Wayland windows using ydotool, activated by a hot key. 
+
 ## 🧠 How I think about agents
 
 The demo is the easy part. What matters is what happens when the agent is wrong, so I build with an independent evaluator rather than letting the generator grade itself, plus tracing, guardrails and token and latency budgets. I write about the failure modes on [Substack](https://substack.com/@ayushaman0) and [Medium](https://medium.com/@amanayush0).
@@ -44,5 +46,5 @@ The demo is the easy part. What matters is what happens when the agent is wrong,
 
 
 ## 📍 Find me here
-[LinkedIn](www.linkedin.com/in/ayushaman24/) | [X](x.com/aman_ayush4) | [Portfolio](ayush-aman.vercel.app) | amanayush2704@gmail.com <br>
+[LinkedIn](https://www.linkedin.com/in/ayushaman24/) | [X](https://x.com/aman_ayush4) | [Portfolio](https://ayush-aman.vercel.app) | amanayush2704@gmail.com <br>
 Open to AI/ML engineering roles where I own the build end to end. 
